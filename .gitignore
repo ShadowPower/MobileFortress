@@ -1,0 +1,23 @@
+# 依赖、缓存和测试产物
+node_modules/
+.cache/
+coverage/
+*.log
+
+# 保留 README 中链接的离线版
+/release/*
+!/release/移动堡垒.html
+
+# 本地环境配置
+.env
+.env.*
+!.env.example
+
+# 编辑器和系统文件
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
